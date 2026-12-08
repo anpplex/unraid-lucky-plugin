@@ -30,7 +30,7 @@
 
   <FILE Name="/boot/config/plugins/&name;/lucky-&version;-x86_64-1.txz" Run="upgradepkg --install-new">
     <URL>https://raw.githubusercontent.com/anpplex/unraid-lucky-plugin/main/dist/packages/lucky-3.5.0-x86_64-1.txz</URL>
-    <MD5>74dfdc6f02bdb6c5c02601910f1e3a71</MD5>
+    <MD5>bc2567682b0f85fcbcdd43a559d828f0</MD5>
   </FILE>
 
   <FILE Run="/bin/bash">
